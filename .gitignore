@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build outputs
+frontend/.next/
+backend/dist/
+
+# Environment and secrets (keep *.example for docs)
+.env
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+!**/.env.example
+!**/.env.local.example
+
+# Uploads (user-generated content)
+uploads/
+backend/uploads/
+
+# OS / IDE
+.DS_Store
+*.log
+.codex/
+
+# Accidental npm artifacts at repo root
+frontend@1.0.0
+next
